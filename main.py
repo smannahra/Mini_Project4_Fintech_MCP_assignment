@@ -55,7 +55,7 @@ def cmd_incident_triage(service: str):
         result = workflow.run(service_name=service)
     console.print_json(json.dumps(result, indent=2))
     if result.get("escalate"):
-        console.print("[bold red]⚠  ESCALATE TO ON-CALL[/bold red]")
+        console.print("[bold red]!! ESCALATE TO ON-CALL[/bold red]")
 
 
 def main():
